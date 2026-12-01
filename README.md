@@ -1,0 +1,2 @@
+# PressCanvas
+Static Bengali-first news photocard editor. Upload index.html to a GitHub repository, import it in Vercel, select Other framework, leave build command empty and deploy. No npm or API key needed. Google Fonts require internet. Uploaded fonts and photos stay in the browser. Save project JSON for backup. Double-click headline to edit; blur to apply. Two headline fields have separate brand colors. Advanced freeform layers and per-word rich text are not implemented.
